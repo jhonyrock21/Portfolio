@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jhonatas David | Sistemas para contabilidade</title>
+<meta name="description" content="Jhonatas David desenvolve sistemas, automações e ferramentas de IA para rotinas contábeis. Conheça 19 projetos, a plataforma e seu método de trabalho.">
+<meta property="og:title" content="Jhonatas David | Sistemas para contabilidade">
+<meta property="og:description" content="19 projetos de automação, sistemas e IA aplicada à contabilidade.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#071b25">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="dominio-grupos-i" viewBox="0 0 52 52"><path d="M29,9 Q31,9 36.5,9 Q42,9 44,9 Q46,9 46,11 Q46,13 46,26 Q46,39 46,41 Q46,43 44,43 Q42,43 36.5,43 Q31,43 29,43 Q27,43 27,41 Q27,39 27,26 Q27,13 27,11 Q27,9 29,9 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="1.5"/><rect x="29" y="12" width="15" height="6" fill="#13496E"/><path d="M34,19 L34,40" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M30,24 L43,24" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M30,30 L43,30" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M30,36 L43,36" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M18,15 L18,10" fill="none" stroke="#012A48" stroke-width="2"/><ellipse cx="18" cy="9" rx="2" ry="2" fill="#13496E"/><path d="M6,22 Q7,22 7.5,22 Q8,22 9,22 Q10,22 10,23 Q10,24 10,26.5 Q10,29 10,30 Q10,31 9,31 Q8,31 7.5,31 Q7,31 6,31 Q5,31 5,30 Q5,29 5,26.5 Q5,24 5,23 Q5,22 6,22 Z" fill="#13496E"/><path d="M28,22 Q29,22 29.5,22 Q30,22 31,22 Q32,22 32,23 Q32,24 32,26.5 Q32,29 32,30 Q32,31 31,31 Q30,31 29.5,31 Q29,31 28,31 Q27,31 27,30 Q27,29 27,26.5 Q27,24 27,23 Q27,22 28,22 Z" fill="#13496E"/><path d="M11,15 Q14,15 18.5,15 Q23,15 26,15 Q29,15 29,18 Q29,21 29,26 Q29,31 29,34 Q29,37 26,37 Q23,37 18.5,37 Q14,37 11,37 Q8,37 8,34 Q8,31 8,26 Q8,21 8,18 Q8,15 11,15 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><ellipse cx="14" cy="24" rx="2" ry="2" fill="#13496E"/><ellipse cx="23" cy="24" rx="2" ry="2" fill="#13496E"/><path d="M13,31 L24,31" fill="none" stroke="#476D82" stroke-width="2"/><path d="M12.5,37 Q14,37 19,37 Q24,37 25.5,37 Q27,37 27,38.5 Q27,40 27,40.5 Q27,41 27,42.5 Q27,44 25.5,44 Q24,44 19,44 Q14,44 12.5,44 Q11,44 11,42.5 Q11,41 11,40.5 Q11,40 11,38.5 Q11,37 12.5,37 Z" fill="#d0dbe2" stroke="#012A48" stroke-width="1.5"/></symbol><symbol id="dominio-notas-inutilizadas-i" viewBox="0 0 52 52"><path d="M14,8 Q17,8 22,8 Q27,8 30,8 Q33,8 33,11 Q33,14 33,26 Q33,38 33,41 Q33,44 30,44 Q27,44 22,44 Q17,44 14,44 Q11,44 11,41 Q11,38 11,26 Q11,14 11,11 Q11,8 14,8 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><path d="M16,17 L28,17" fill="none" stroke="#476D82" stroke-width="2"/><path d="M16,23 L28,23" fill="none" stroke="#476D82" stroke-width="2"/><path d="M16,29 L24,29" fill="none" stroke="#476D82" stroke-width="2"/><ellipse cx="35.5" cy="36.5" rx="9.5" ry="9.5" fill="#476D82" stroke="#FFFFFF" stroke-width="2"/><path d="M31.5,37.5 L34.5,40.5 L40.5,32.5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></symbol><symbol id="fiscal-apuracao-icms-i" viewBox="0 0 52 52"><path d="M8.5,7 Q11,7 18.5,7 Q26,7 28.5,7 Q31,7 31,9.5 Q31,12 31,25.5 Q31,39 31,41.5 Q31,44 28.5,44 Q26,44 18.5,44 Q11,44 8.5,44 Q6,44 6,41.5 Q6,39 6,25.5 Q6,12 6,9.5 Q6,7 8.5,7 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><path d="M11,11 Q12,11 18.5,11 Q25,11 26,11 Q27,11 27,12 Q27,13 27,15 Q27,17 27,18 Q27,19 26,19 Q25,19 18.5,19 Q12,19 11,19 Q10,19 10,18 Q10,17 10,15 Q10,13 10,12 Q10,11 11,11 Z" fill="#d0dbe2"/><ellipse cx="12.83" cy="24.33" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="18.5" cy="24.33" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="24.16" cy="24.33" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="12.83" cy="31" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="18.5" cy="31" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="24.16" cy="31" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="12.83" cy="37.66" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="18.5" cy="37.66" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="24.16" cy="37.66" rx="1.5" ry="1.5" fill="#13496E"/><rect x="25" y="23" width="14" height="14" fill="#13496E" stroke="#FFFFFF" stroke-width="1"/><path d="M39,28 L45,28 L49,33 L49,38 L39,38 Z" fill="#13496E" stroke="#FFFFFF" stroke-width="1"/><path d="M41,30 L44,30 L47,33 L41,33 Z" fill="#d0dbe2"/><path d="M24,38 L49,38" fill="none" stroke="#012A48" stroke-width="2"/><ellipse cx="31" cy="40" rx="4" ry="4" fill="#012A48" stroke="#FFFFFF" stroke-width="1"/><ellipse cx="31" cy="40" rx="1.5" ry="1.5" fill="#FFFFFF"/><ellipse cx="44" cy="40" rx="4" ry="4" fill="#012A48" stroke="#FFFFFF" stroke-width="1"/><ellipse cx="44" cy="40" rx="1.5" ry="1.5" fill="#FFFFFF"/></symbol><symbol id="fiscal-auxiliar-dominio-i" viewBox="0 0 52 52"><path d="M9,6 Q11,6 24.5,6 Q38,6 40,6 Q42,6 42,8 Q42,10 42,18 Q42,26 42,28 Q42,30 40,30 Q38,30 24.5,30 Q11,30 9,30 Q7,30 7,28 Q7,26 7,18 Q7,10 7,8 Q7,6 9,6 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><rect x="9" y="8" width="31" height="6" fill="#012A48"/><path d="M12,20 L32,20" fill="none" stroke="#476D82" stroke-width="1.5"/><path d="M12,25 L25,25" fill="none" stroke="#9FB1BF" stroke-width="1.5"/><path d="M24,32 L24,34" fill="none" stroke="#012A48" stroke-width="3" stroke-linecap="round"/><polygon points="24,42 19.5,32 24,34 28.5,32" fill="#012A48"/><path d="M13,46 L35,46" fill="none" stroke="#012A48" stroke-width="2" stroke-linecap="round"/></symbol><symbol id="fiscal-envio-guias-i" viewBox="0 0 52 52"><path d="M9.5,6 Q11,6 20,6 Q29,6 30.5,6 Q32,6 32,7.5 Q32,9 32,21 Q32,33 32,34.5 Q32,36 30.5,36 Q29,36 20,36 Q11,36 9.5,36 Q8,36 8,34.5 Q8,33 8,21 Q8,9 8,7.5 Q8,6 9.5,6 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="1.5"/><rect x="9" y="7" width="22" height="5" fill="#13496E"/><path d="M12,24 L12,31" fill="none" stroke="#012A48" stroke-width="2"/><path d="M14.3,24 L14.3,31" fill="none" stroke="#012A48" stroke-width="1"/><path d="M16.6,24 L16.6,31" fill="none" stroke="#012A48" stroke-width="2"/><path d="M18.9,24 L18.9,31" fill="none" stroke="#012A48" stroke-width="1"/><path d="M21.2,24 L21.2,31" fill="none" stroke="#012A48" stroke-width="1"/><path d="M23.5,24 L23.5,31" fill="none" stroke="#012A48" stroke-width="2"/><path d="M25.8,24 L25.8,31" fill="none" stroke="#012A48" stroke-width="1"/><path d="M28.1,24 L28.1,31" fill="none" stroke="#012A48" stroke-width="2"/><path d="M20,27 Q22,27 32,27 Q42,27 44,27 Q46,27 46,29 Q46,31 46,36.5 Q46,42 46,44 Q46,46 44,46 Q42,46 32,46 Q22,46 20,46 Q18,46 18,44 Q18,42 18,36.5 Q18,31 18,29 Q18,27 20,27 Z" fill="#d0dbe2" stroke="#012A48" stroke-width="2"/><path d="M19,29 L32,38 L45,29" fill="none" stroke="#012A48" stroke-width="1.5"/></symbol><symbol id="fiscal-envio-informativos-i" viewBox="0 0 52 52"><path d="M8,16 Q10,16 23,16 Q36,16 38,16 Q40,16 40,18 Q40,20 40,29 Q40,38 40,40 Q40,42 38,42 Q36,42 23,42 Q10,42 8,42 Q6,42 6,40 Q6,38 6,29 Q6,20 6,18 Q6,16 8,16 Z" fill="#d0dbe2" stroke="#012A48" stroke-width="2"/><path d="M7,18 L23,31 L39,18" fill="none" stroke="#012A48" stroke-width="1.5"/><path d="M29.5,6 Q31,6 38,6 Q45,6 46.5,6 Q48,6 48,7.5 Q48,9 48,16 Q48,23 48,24.5 Q48,26 46.5,26 Q45,26 38,26 Q31,26 29.5,26 Q28,26 28,24.5 Q28,23 28,16 Q28,9 28,7.5 Q28,6 29.5,6 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="1.5"/><rect x="29" y="7" width="18" height="5" fill="#13496E"/><path d="M32,16 L44,16" fill="none" stroke="#476D82" stroke-width="1.5"/><path d="M32,21 L44,21" fill="none" stroke="#476D82" stroke-width="1.5"/></symbol><symbol id="fiscal-envio-simples-nacional-i" viewBox="0 0 52 52"><path d="M8.5,7 Q10,7 17.5,7 Q25,7 26.5,7 Q28,7 28,8.5 Q28,10 28,21.5 Q28,33 28,34.5 Q28,36 26.5,36 Q25,36 17.5,36 Q10,36 8.5,36 Q7,36 7,34.5 Q7,33 7,21.5 Q7,10 7,8.5 Q7,7 8.5,7 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="1.5"/><path d="M12,15 L23,15" fill="none" stroke="#13496E" stroke-width="1.5"/><path d="M12,21 L23,21" fill="none" stroke="#476D82" stroke-width="1.5"/><path d="M13.5,2 Q15,2 22.5,2 Q30,2 31.5,2 Q33,2 33,3.5 Q33,5 33,16.5 Q33,28 33,29.5 Q33,31 31.5,31 Q30,31 22.5,31 Q15,31 13.5,31 Q12,31 12,29.5 Q12,28 12,16.5 Q12,5 12,3.5 Q12,2 13.5,2 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="1.5"/><path d="M17,10 L28,10" fill="none" stroke="#13496E" stroke-width="1.5"/><path d="M17,16 L28,16" fill="none" stroke="#476D82" stroke-width="1.5"/><path d="M17,25 Q19,25 31,25 Q43,25 45,25 Q47,25 47,27 Q47,29 47,35 Q47,41 47,43 Q47,45 45,45 Q43,45 31,45 Q19,45 17,45 Q15,45 15,43 Q15,41 15,35 Q15,29 15,27 Q15,25 17,25 Z" fill="#d0dbe2" stroke="#012A48" stroke-width="2"/><path d="M16,27 L31,38 L46,27" fill="none" stroke="#012A48" stroke-width="1.5"/><path d="M33,18 L40,18" fill="none" stroke="#13496E" stroke-width="3"/><polygon points="48,18 38,22.5 40,18 38,13.5" fill="#13496E"/></symbol><symbol id="fiscal-onvio-notificacoes-i" viewBox="0 0 52 52"><path d="M14,8 Q17,8 22,8 Q27,8 30,8 Q33,8 33,11 Q33,14 33,26 Q33,38 33,41 Q33,44 30,44 Q27,44 22,44 Q17,44 14,44 Q11,44 11,41 Q11,38 11,26 Q11,14 11,11 Q11,8 14,8 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><path d="M16,17 L28,17" fill="none" stroke="#FE582E" stroke-width="2"/><path d="M16,23 L28,23" fill="none" stroke="#476D82" stroke-width="2"/><path d="M16,29 L24,29" fill="none" stroke="#476D82" stroke-width="2"/><ellipse cx="36.5" cy="14.5" rx="2.5" ry="2.5" fill="#FE582E" stroke="#FFFFFF" stroke-width="1"/><path d="M36.5,17 L36.5,20" fill="none" stroke="#012A48" stroke-width="2"/><path d="M36.5,36 Q25,36 26.5,34 Q28,32 28,29 Q28,26 29,23.5 Q30,21 33.25,19.5 Q36.5,18 39.75,19.5 Q43,21 44,23.5 Q45,26 45,29 Q45,32 46.5,34 Q48,36 36.5,36 Z" fill="#ffded5" stroke="#012A48" stroke-width="2"/><path d="M25,36 L48,36" fill="none" stroke="#FE582E" stroke-width="2.5" stroke-linecap="round"/><ellipse cx="36.5" cy="39.5" rx="2.5" ry="2.5" fill="#012A48" stroke="#FFFFFF" stroke-width="1"/></symbol><symbol id="fiscal-quantidades-valores-web-i" viewBox="0 0 52 52"><path d="M8,6 Q10,6 21,6 Q32,6 34,6 Q36,6 36,8 Q36,10 36,23 Q36,36 36,38 Q36,40 34,40 Q32,40 21,40 Q10,40 8,40 Q6,40 6,38 Q6,36 6,23 Q6,10 6,8 Q6,6 8,6 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="1.5"/><rect x="8" y="9" width="26" height="6" fill="#012A48"/><path d="M13,16 L13,37" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M9,21 L33,21" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M9,27 L33,27" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M9,33 L33,33" fill="none" stroke="#9FB1BF" stroke-width="1"/><ellipse cx="35.5" cy="36.5" rx="9.5" ry="9.5" fill="#012A48" stroke="#FFFFFF" stroke-width="2"/><path d="M30.5,36.5 L40.5,36.5" fill="none" stroke="#FFFFFF" stroke-width="2"/><path d="M35.5,31.5 L35.5,41.5" fill="none" stroke="#FFFFFF" stroke-width="2"/></symbol><symbol id="fiscal-regime-especial-i" viewBox="0 0 52 52"><path d="M9,7 Q11,7 21,7 Q31,7 33,7 Q35,7 35,9 Q35,11 35,26 Q35,41 35,43 Q35,45 33,45 Q31,45 21,45 Q11,45 9,45 Q7,45 7,43 Q7,41 7,26 Q7,11 7,9 Q7,7 9,7 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="1.5"/><rect x="9" y="10" width="24" height="6" fill="#476D82"/><path d="M14,17 L14,42" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M10,22 L32,22" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M10,28 L32,28" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M10,34 L32,34" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M27,9 L27,23 L31,19 L34,25 L37,23 L34,18 L40,18 Z" fill="#012A48" stroke="#FFFFFF" stroke-width="1"/><path d="M37,21 L37,35 L41,31 L44,37 L47,35 L44,30 L50,30 Z" fill="#476D82" stroke="#FFFFFF" stroke-width="1"/><path d="M28,31 L28,45 L32,41 L35,47 L38,45 L35,40 L41,40 Z" fill="#476D82" stroke="#FFFFFF" stroke-width="1"/></symbol><symbol id="fiscal-retencoes-i" viewBox="0 0 52 52"><path d="M10,10 Q12,10 21,10 Q30,10 32,10 Q34,10 34,12 Q34,14 34,27 Q34,40 34,42 Q34,44 32,44 Q30,44 21,44 Q12,44 10,44 Q8,44 8,42 Q8,40 8,27 Q8,14 8,12 Q8,10 10,10 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><path d="M16.5,7 Q18,7 21,7 Q24,7 25.5,7 Q27,7 27,8.5 Q27,10 27,10 Q27,10 27,11.5 Q27,13 25.5,13 Q24,13 21,13 Q18,13 16.5,13 Q15,13 15,11.5 Q15,10 15,10 Q15,10 15,8.5 Q15,7 16.5,7 Z" fill="#ffded5" stroke="#012A48" stroke-width="1.5"/><path d="M14,20 L28,20" fill="none" stroke="#476D82" stroke-width="2"/><path d="M14,26 L28,26" fill="none" stroke="#476D82" stroke-width="2"/><path d="M14,32 L24,32" fill="none" stroke="#476D82" stroke-width="2"/><path d="M27,38 L31,42 L45,28 L41,24 Z" fill="#FE582E" stroke="#FFFFFF" stroke-width="2"/><path d="M27,38 L31,42 L25,44 Z" fill="#012A48" stroke="#FFFFFF" stroke-width="1"/><path d="M41,25 L44,28" fill="none" stroke="#012A48" stroke-width="1.5"/></symbol><symbol id="fiscal-simples-nacional-i" viewBox="0 0 52 52"><path d="M28,31 Q29,31 30,31 Q31,31 32,31 Q33,31 33,32 Q33,33 33,37.5 Q33,42 33,43 Q33,44 32,44 Q31,44 30,44 Q29,44 28,44 Q27,44 27,43 Q27,42 27,37.5 Q27,33 27,32 Q27,31 28,31 Z" fill="#476D82"/><path d="M36,22 Q37,22 38,22 Q39,22 40,22 Q41,22 41,23 Q41,24 41,33 Q41,42 41,43 Q41,44 40,44 Q39,44 38,44 Q37,44 36,44 Q35,44 35,43 Q35,42 35,33 Q35,24 35,23 Q35,22 36,22 Z" fill="#13496E"/><path d="M44,12 Q45,12 46,12 Q47,12 48,12 Q49,12 49,13 Q49,14 49,28 Q49,42 49,43 Q49,44 48,44 Q47,44 46,44 Q45,44 44,44 Q43,44 43,43 Q43,42 43,28 Q43,14 43,13 Q43,12 44,12 Z" fill="#FE582E"/><path d="M29,28 L38,19 L46,9" fill="none" stroke="#012A48" stroke-width="2" stroke-linecap="round"/><path d="M8.5,8 Q11,8 18.5,8 Q26,8 28.5,8 Q31,8 31,10.5 Q31,13 31,26 Q31,39 31,41.5 Q31,44 28.5,44 Q26,44 18.5,44 Q11,44 8.5,44 Q6,44 6,41.5 Q6,39 6,26 Q6,13 6,10.5 Q6,8 8.5,8 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><path d="M11,12 Q12,12 18.5,12 Q25,12 26,12 Q27,12 27,13 Q27,14 27,16 Q27,18 27,19 Q27,20 26,20 Q25,20 18.5,20 Q12,20 11,20 Q10,20 10,19 Q10,18 10,16 Q10,14 10,13 Q10,12 11,12 Z" fill="#ffded5"/><ellipse cx="12.83" cy="25.16" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="18.5" cy="25.16" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="24.16" cy="25.16" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="12.83" cy="31.5" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="18.5" cy="31.5" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="24.16" cy="31.5" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="12.83" cy="37.83" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="18.5" cy="37.83" rx="1.5" ry="1.5" fill="#476D82"/><ellipse cx="24.16" cy="37.83" rx="1.5" ry="1.5" fill="#FE582E"/></symbol><symbol id="geral-certificados-digitais-i" viewBox="0 0 52 52"><path d="M14,8 Q17,8 22,8 Q27,8 30,8 Q33,8 33,11 Q33,14 33,26 Q33,38 33,41 Q33,44 30,44 Q27,44 22,44 Q17,44 14,44 Q11,44 11,41 Q11,38 11,26 Q11,14 11,11 Q11,8 14,8 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><path d="M16,17 L28,17" fill="none" stroke="#476D82" stroke-width="2"/><path d="M16,23 L28,23" fill="none" stroke="#476D82" stroke-width="2"/><path d="M16,29 L24,29" fill="none" stroke="#476D82" stroke-width="2"/><ellipse cx="35" cy="35" rx="9" ry="9" fill="#13496E" stroke="#FFFFFF" stroke-width="2"/><path d="M30,42 L30,50 L35,46 L40,50 L40,42 Z" fill="#13496E" stroke="#FFFFFF" stroke-width="1"/></symbol><symbol id="geral-reforma-tributaria-i" viewBox="0 0 52 52"><path d="M14,8 Q17,8 22,8 Q27,8 30,8 Q33,8 33,11 Q33,14 33,26 Q33,38 33,41 Q33,44 30,44 Q27,44 22,44 Q17,44 14,44 Q11,44 11,41 Q11,38 11,26 Q11,14 11,11 Q11,8 14,8 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><path d="M16,17 L28,17" fill="none" stroke="#476D82" stroke-width="2"/><path d="M16,23 L28,23" fill="none" stroke="#476D82" stroke-width="2"/><path d="M16,29 L24,29" fill="none" stroke="#476D82" stroke-width="2"/><path d="M36,22 L36,44" fill="none" stroke="#012A48" stroke-width="2"/><path d="M27,26 L45,26" fill="none" stroke="#012A48" stroke-width="2"/><path d="M23,32 A5,5 0 0 0 33,32 Z" fill="#13496E" stroke="#13496E" stroke-width="1"/><path d="M39,32 A5,5 0 0 0 49,32 Z" fill="#13496E" stroke="#13496E" stroke-width="1"/><path d="M31,44 L41,44" fill="none" stroke="#012A48" stroke-width="2"/></symbol><symbol id="mercantil-acompanhamento-processos-i" viewBox="0 0 52 52"><path d="M12,6 Q15,6 25,6 Q35,6 38,6 Q41,6 41,9 Q41,12 41,26 Q41,40 41,43 Q41,46 38,46 Q35,46 25,46 Q15,46 12,46 Q9,46 9,43 Q9,40 9,26 Q9,12 9,9 Q9,6 12,6 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><path d="M17,15 L17,37" fill="none" stroke="#9FB1BF" stroke-width="2"/><ellipse cx="17" cy="15" rx="4" ry="4" fill="#FE582E" stroke="#FE582E" stroke-width="1.5"/><path d="M25,15 L36,15" fill="none" stroke="#476D82" stroke-width="2" stroke-linecap="round"/><ellipse cx="17" cy="26" rx="4" ry="4" fill="#FE582E" stroke="#FE582E" stroke-width="1.5"/><path d="M25,26 L33,26" fill="none" stroke="#476D82" stroke-width="2" stroke-linecap="round"/><ellipse cx="17" cy="37" rx="4" ry="4" fill="#FFFFFF" stroke="#012A48" stroke-width="1.5"/><path d="M25,37 L30,37" fill="none" stroke="#9FB1BF" stroke-width="2" stroke-linecap="round"/></symbol><symbol id="mercantil-certidoes-i" viewBox="0 0 52 52"><path d="M14,8 Q17,8 22,8 Q27,8 30,8 Q33,8 33,11 Q33,14 33,26 Q33,38 33,41 Q33,44 30,44 Q27,44 22,44 Q17,44 14,44 Q11,44 11,41 Q11,38 11,26 Q11,14 11,11 Q11,8 14,8 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><path d="M16,17 L28,17" fill="none" stroke="#13496E" stroke-width="2"/><path d="M16,23 L28,23" fill="none" stroke="#476D82" stroke-width="2"/><path d="M16,29 L24,29" fill="none" stroke="#476D82" stroke-width="2"/><path d="M28.5,25 Q30,25 37,25 Q44,25 45.5,25 Q47,25 47,26.5 Q47,28 47,35 Q47,42 47,43.5 Q47,45 45.5,45 Q44,45 37,45 Q30,45 28.5,45 Q27,45 27,43.5 Q27,42 27,35 Q27,28 27,26.5 Q27,25 28.5,25 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="1.5"/><rect x="28" y="26" width="18" height="5" fill="#13496E"/><ellipse cx="37" cy="38" rx="3" ry="3" fill="#FE582E"/></symbol><symbol id="mercantil-formulario-i" viewBox="0 0 52 52"><path d="M14,8 Q17,8 22,8 Q27,8 30,8 Q33,8 33,11 Q33,14 33,26 Q33,38 33,41 Q33,44 30,44 Q27,44 22,44 Q17,44 14,44 Q11,44 11,41 Q11,38 11,26 Q11,14 11,11 Q11,8 14,8 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><path d="M16,17 L28,17" fill="none" stroke="#476D82" stroke-width="2"/><path d="M16,23 L28,23" fill="none" stroke="#476D82" stroke-width="2"/><path d="M16,29 L24,29" fill="none" stroke="#476D82" stroke-width="2"/><ellipse cx="35.5" cy="36.5" rx="9.5" ry="9.5" fill="#13496E" stroke="#FFFFFF" stroke-width="2"/><path d="M31.5,37.5 L34.5,40.5 L40.5,32.5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></symbol><symbol id="mercantil-licencas-i" viewBox="0 0 52 52"><path d="M10,8 Q12,8 24,8 Q36,8 38,8 Q40,8 40,10 Q40,12 40,25 Q40,38 40,40 Q40,42 38,42 Q36,42 24,42 Q12,42 10,42 Q8,42 8,40 Q8,38 8,25 Q8,12 8,10 Q8,8 10,8 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="1.5"/><rect x="10" y="11" width="28" height="6" fill="#13496E"/><path d="M15,18 L15,39" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M11,23 L37,23" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M11,29 L37,29" fill="none" stroke="#9FB1BF" stroke-width="1"/><path d="M11,35 L37,35" fill="none" stroke="#9FB1BF" stroke-width="1"/><ellipse cx="35.5" cy="36.5" rx="9.5" ry="9.5" fill="#13496E" stroke="#FFFFFF" stroke-width="2"/><ellipse cx="35.5" cy="36.5" rx="5" ry="5" fill="none" stroke="#FFFFFF" stroke-width="2"/><path d="M35.5,31.5 L35.5,27.5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></symbol><symbol id="mercantil-relacao-empresas-socios-i" viewBox="0 0 52 52"><path d="M7.5,14 Q9,14 14,14 Q19,14 20.5,14 Q22,14 22,15.5 Q22,17 22,29 Q22,41 22,42.5 Q22,44 20.5,44 Q19,44 14,44 Q9,44 7.5,44 Q6,44 6,42.5 Q6,41 6,29 Q6,17 6,15.5 Q6,14 7.5,14 Z" fill="#FFFFFF" stroke="#012A48" stroke-width="2"/><path d="M10,20 L18,20" fill="none" stroke="#476D82" stroke-width="2"/><path d="M10,27 L18,27" fill="none" stroke="#476D82" stroke-width="2"/><path d="M10,34 L18,34" fill="none" stroke="#476D82" stroke-width="2"/><path d="M23,29 L31,29" fill="none" stroke="#13496E" stroke-width="3" stroke-linecap="round"/><ellipse cx="39" cy="17" rx="5" ry="5" fill="#d0dbe2" stroke="#012A48" stroke-width="2"/><path d="M48,35 A9,11 0 0 0 30,35 Z" fill="#d0dbe2" stroke="#012A48" stroke-width="2"/></symbol></svg>
+<div class="lanterna" aria-hidden="true"></div>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <a class="nome" href="#inicio">Jhonatas David</a>
+  <nav aria-label="Seções">
+    <a href="#agentes">Projetos</a>
+    <a href="#plataforma">Plataforma</a>
+    <a href="#manuais">Manuais</a>
+    <a href="#metodo">Método</a>
+    <a href="#ia">Uso de IA</a>
+    <a href="#perfil">Perfil</a>
+    <a href="#academicos">Formação</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<!-- ============================ ABERTURA ============================ -->
+<section class="abertura" id="inicio">
+  <div class="miolo">
+    <div class="chamada">
+      <div><p class="sobretitulo">ENGENHARIA DE COMPUTAÇÃO · IA · CONTABILIDADE</p><h1>Eu transformo rotina contábil em sistema.</h1></div>
+      <div>
+        <p>Sou Jhonatas David. Desde abril de 2026, desenvolvo automações e sistemas para um escritório de contabilidade, da rotina fiscal à entrega para a equipe. Explore os 19 projetos abaixo.</p>
+        <p class="acoes"><a class="botao" href="#casos">Ver projetos em ação</a><a class="botao vazado" href="#perfil">Conhecer meu perfil</a></p>
+      </div>
+    </div>
+
+    <div class="calculadora" id="calculadora">
+      <div class="visor" aria-live="polite">
+        <p class="numero" id="v-numero">19</p>
+        <div>
+          <p class="v-titulo" id="v-titulo">projetos apresentados</p>
+          <p id="v-texto">Soluções em diferentes fases, para Fiscal, Mercantil e projetos gerais. Selecione uma tecla para conhecer cada uma.</p>
+        </div>
+        <a id="v-link" href="#agentes">Ver todos</a>
+      </div>
+      <div class="teclas">
+        <a class="tecla fiscal" href="#fiscal-retencoes" style="--n:1"><svg class="ico" aria-hidden="true"><use href="#fiscal-retencoes-i"/></svg><span>Retenções</span></a>
+        <a class="tecla fiscal" href="#dominio-grupos" style="--n:2"><svg class="ico" aria-hidden="true"><use href="#dominio-grupos-i"/></svg><span>Grupos</span></a>
+        <a class="tecla fiscal" href="#dominio-notas-inutilizadas" style="--n:3"><svg class="ico" aria-hidden="true"><use href="#dominio-notas-inutilizadas-i"/></svg><span>Notas</span></a>
+        <a class="tecla fiscal" href="#fiscal-apuracao-icms" style="--n:4"><svg class="ico" aria-hidden="true"><use href="#fiscal-apuracao-icms-i"/></svg><span>Frete</span></a>
+        <a class="tecla fiscal" href="#fiscal-regime-especial" style="--n:5"><svg class="ico" aria-hidden="true"><use href="#fiscal-regime-especial-i"/></svg><span>Regime</span></a>
+        <a class="tecla fiscal" href="#fiscal-simples-nacional" style="--n:6"><svg class="ico" aria-hidden="true"><use href="#fiscal-simples-nacional-i"/></svg><span>Simulador</span></a>
+        <a class="tecla fiscal" href="#fiscal-quantidades-valores-web" style="--n:7"><svg class="ico" aria-hidden="true"><use href="#fiscal-quantidades-valores-web-i"/></svg><span>Gerenciais</span></a>
+        <a class="tecla fiscal" href="#fiscal-auxiliar-dominio" style="--n:8"><svg class="ico" aria-hidden="true"><use href="#fiscal-auxiliar-dominio-i"/></svg><span>Resumos</span></a>
+        <a class="tecla fiscal" href="#fiscal-envio-simples-nacional" style="--n:9"><svg class="ico" aria-hidden="true"><use href="#fiscal-envio-simples-nacional-i"/></svg><span>Simples</span></a>
+        <a class="tecla fiscal" href="#fiscal-onvio-notificacoes" style="--n:10"><svg class="ico" aria-hidden="true"><use href="#fiscal-onvio-notificacoes-i"/></svg><span>Onvio</span></a>
+        <a class="tecla fiscal" href="#fiscal-envio-informativos" style="--n:11"><svg class="ico" aria-hidden="true"><use href="#fiscal-envio-informativos-i"/></svg><span>Informes</span></a>
+        <a class="tecla fiscal" href="#fiscal-envio-guias" style="--n:12"><svg class="ico" aria-hidden="true"><use href="#fiscal-envio-guias-i"/></svg><span>Guias</span></a>
+        <a class="tecla mercantil" href="#mercantil-licencas" style="--n:13"><svg class="ico" aria-hidden="true"><use href="#mercantil-licencas-i"/></svg><span>Licenças</span></a>
+        <a class="tecla mercantil" href="#mercantil-acompanhamento-processos" style="--n:14"><svg class="ico" aria-hidden="true"><use href="#mercantil-acompanhamento-processos-i"/></svg><span>Processos</span></a>
+        <a class="tecla mercantil" href="#mercantil-relacao-empresas-socios" style="--n:15"><svg class="ico" aria-hidden="true"><use href="#mercantil-relacao-empresas-socios-i"/></svg><span>Sócios</span></a>
+        <a class="tecla mercantil" href="#mercantil-certidoes" style="--n:16"><svg class="ico" aria-hidden="true"><use href="#mercantil-certidoes-i"/></svg><span>Certidões</span></a>
+        <a class="tecla mercantil" href="#mercantil-formulario" style="--n:17"><svg class="ico" aria-hidden="true"><use href="#mercantil-formulario-i"/></svg><span>Abertura</span></a>
+        <a class="tecla geral" href="#geral-certificados-digitais" style="--n:18"><svg class="ico" aria-hidden="true"><use href="#geral-certificados-digitais-i"/></svg><span>Certificados</span></a>
+        <a class="tecla geral" href="#geral-reforma-tributaria" style="--n:19"><svg class="ico" aria-hidden="true"><use href="#geral-reforma-tributaria-i"/></svg><span>Reforma</span></a>
+        <a class="tecla igual" href="#agentes" style="--n:20"><b>=</b><span>Total</span></a>
+      </div>
+      <p class="legenda"><span class="fiscal">Fiscal</span><span class="mercantil">Mercantil</span><span class="geral">Projetos gerais</span></p>
+    </div>
+
+    <dl class="numeros">
+      <div><dd>19</dd><dt>projetos apresentados</dt></div>
+      <div><dd>3</dd><dt>frentes de atuação</dt></div>
+      <div><dd>7</dd><dt>manuais de uso</dt></div>
+      <div><dd>1</dd><dt>plataforma integradora</dt></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============================ AGENTES ============================ -->
+<section class="faixa" id="agentes">
+  <div class="miolo">
+    <div class="titulo">
+      <h2>19 projetos e o que cada um faz</h2>
+      <p>Há ferramentas para Windows e para o navegador, em fases diferentes de validação. Cada uma nasceu de uma tarefa concreta e inclui conferências para reduzir erros.</p>
+    </div>
+    <div class="filtro">
+      <label class="busca">
+        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m13 13 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span class="oculto">Buscar agente</span>
+        <input id="busca" type="search" placeholder="Busque: guia, certidao, simpels" autocomplete="off" spellcheck="false">
+      </label>
+      <div class="setores" role="group" aria-label="Setor">
+        <button type="button" data-setor="" aria-pressed="true">Todos</button>
+        <button type="button" data-setor="fiscal" aria-pressed="false">Fiscal</button>
+        <button type="button" data-setor="mercantil" aria-pressed="false">Mercantil</button>
+        <button type="button" data-setor="geral" aria-pressed="false">Gerais</button>
+      </div>
+      <p id="contagem" aria-live="polite">19 projetos</p>
+    </div>
+    <section class="setor" data-setor="fiscal" aria-labelledby="t-fiscal">
+      <h3 id="t-fiscal">Setor Fiscal <small>12 projetos</small></h3>
+      <div class="cartoes" tabindex="0" role="group" aria-label="Agentes: Setor Fiscal">
+      <article id="fiscal-retencoes" class="agente fiscal" data-estado="producao" data-onde="Windows">
+        <header><svg class="ico" aria-hidden="true"><use href="#fiscal-retencoes-i"/></svg><div><h4>Relatório de Retenções</h4><p><span class="estado producao">Em produção</span><span>Windows</span><span>Com manual</span></p></div></header>
+        <p class="resumo">Lê as notas do mês e preenche as retenções numa cópia da planilha central.</p>
+        <ul><li>Lê XML de <span class="nq">NF-e</span>, <span class="nq">NFC-e</span>, <span class="nq">NFS-e</span>, <span class="nq">CF-e</span> e <span class="nq">CT-e</span>, até dentro de ZIP</li><li>Preenche só os campos fiscais e mantém as fórmulas</li><li>Identifica as empresas MEI do lote</li></ul>
+        <dl><dt>Antes</dt><dd>Abrir nota por nota e transcrever as retenções para a planilha central.</dd><dt>Trava</dt><dd>A planilha original nunca é alterada.</dd></dl>
+      </article>
+      <article id="dominio-grupos" class="agente fiscal" data-estado="producao" data-onde="Windows">
+        <header><svg class="ico" aria-hidden="true"><use href="#dominio-grupos-i"/></svg><div><h4>Preenchimento e Alteração de Grupos</h4><p><span class="estado producao">Em produção</span><span>Windows</span><span>Com manual</span></p></div></header>
+        <p class="resumo">Classifica os produtos da planilha e preenche a tela do sistema fiscal.</p>
+        <ul><li>Preenche descrição, NCM e grupo, linha por linha</li><li>Relê o que digitou e corrige o que não bateu</li><li>Encadeia os lotes no modo contínuo</li></ul>
+        <dl><dt>Antes</dt><dd>Digitar centenas de produtos por competência, classificando um a um.</dd><dt>Trava</dt><dd>Por padrão, o clique fiscal final é de uma pessoa.</dd></dl>
+      </article>
+      <article id="dominio-notas-inutilizadas" class="agente fiscal" data-estado="producao" data-onde="Windows">
+        <header><svg class="ico" aria-hidden="true"><use href="#dominio-notas-inutilizadas-i"/></svg><div><h4>Notas Inutilizadas</h4><p><span class="estado producao">Em produção</span><span>Windows</span><span>Com manual</span></p></div></header>
+        <p class="resumo">Lê o print das notas e lança no sistema fiscal o lote confirmado.</p>
+        <ul><li>Aceita print colado ou arrastado</li><li>Abre cada linha para revisão antes de lançar</li><li>Espera o sistema responder entre uma nota e outra</li></ul>
+        <dl><dt>Antes</dt><dd>Copiar de um print, número por número, as notas a registrar.</dd><dt>Trava</dt><dd>A nota é marcada antes da última espera, para não ser lançada duas vezes.</dd><dt>Validação</dt><dd>A última alteração ainda precisa de ensaio ao vivo.</dd></dl>
+      </article>
+      <article id="fiscal-apuracao-icms" class="agente fiscal" data-estado="producao" data-onde="Windows">
+        <header><svg class="ico" aria-hidden="true"><use href="#fiscal-apuracao-icms-i"/></svg><div><h4>Cálculo de Frete</h4><p><span class="estado producao">Em produção</span><span>Windows</span><span>Com manual</span></p></div></header>
+        <p class="resumo">Liga cada nota ao conhecimento de transporte e monta a apuração do frete.</p>
+        <ul><li>Separa CIF de FOB pelo tomador do frete</li><li>Calcula o crédito de ICMS do frete</li><li>Entrega uma planilha nova, com as fórmulas prontas</li></ul>
+        <dl><dt>Antes</dt><dd>Cruzar as entradas do mês com os relatórios de <span class="nq">CT-e</span>.</dd><dt>Trava</dt><dd>Sem certeza do mês, o agente pergunta. Não mistura competências.</dd></dl>
+      </article>
+      <article id="fiscal-regime-especial" class="agente fiscal" data-estado="producao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#fiscal-regime-especial-i"/></svg><div><h4>Controle Regime Especial</h4><p><span class="estado producao">Em produção</span><span>Navegador</span></p></div></header>
+        <p class="resumo">Controla os regimes especiais numa planilha online, com várias pessoas ao mesmo tempo.</p>
+        <ul><li>Mostra quem está editando cada célula</li><li>Conta os vencidos e os que vencem em 90 dias</li><li>Importa e exporta Excel</li></ul>
+        <dl><dt>Antes</dt><dd>Uma planilha compartilhada em que uma pessoa sobrescrevia a outra.</dd><dt>Trava</dt><dd>Cada mudança guarda autor, hora e o valor de antes e de depois.</dd></dl>
+      </article>
+      <article id="fiscal-simples-nacional" class="agente fiscal" data-estado="producao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#fiscal-simples-nacional-i"/></svg><div><h4>Simulador Simples Nacional</h4><p><span class="estado producao">Em produção</span><span>Navegador</span></p></div></header>
+        <p class="resumo">Estima o DAS nas seis faixas e mostra a conta de cada tributo.</p>
+        <ul><li>Lê o extrato do DAS em PDF</li><li>Calcula o Fator R e a alíquota efetiva</li><li>Gera a memória de cálculo em PDF e Excel</li></ul>
+        <dl><dt>Antes</dt><dd>Estimar o DAS em planilha, com risco de errar faixa ou Fator R.</dd><dt>Trava</dt><dd>Roda inteiro no navegador. Nenhum dado digitado é enviado.</dd><dt>Validação</dt><dd>Comparação fiscal com o PGDAS-D ainda pendente.</dd></dl>
+      </article>
+      <article id="fiscal-quantidades-valores-web" class="agente fiscal" data-estado="producao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#fiscal-quantidades-valores-web-i"/></svg><div><h4>Informações Gerenciais Online</h4><p><span class="estado producao">Em produção</span><span>Navegador</span></p></div></header>
+        <p class="resumo">Lê os relatórios e reúne os valores de revenda e consumo de cada empresa.</p>
+        <ul><li>Lê print, PDF e planilha no próprio escritório</li><li>Reúne as empresas numa grade compartilhada</li><li>Reaproveita o cadastro no mês seguinte</li></ul>
+        <dl><dt>Antes</dt><dd>Somar revenda e consumo de cada empresa a partir de prints.</dd><dt>Trava</dt><dd>Compara a soma lida com o total impresso antes de aceitar.</dd></dl>
+      </article>
+      <article id="fiscal-auxiliar-dominio" class="agente fiscal" data-estado="producao" data-onde="Windows">
+        <header><svg class="ico" aria-hidden="true"><use href="#fiscal-auxiliar-dominio-i"/></svg><div><h4>Baixar Resumos do Domínio</h4><p><span class="estado producao">Em produção</span><span>Windows</span></p></div></header>
+        <p class="resumo">Percorre as empresas no sistema fiscal e baixa o resumo de cada uma.</p>
+        <ul><li>Troca de empresa e gera o relatório sozinho</li><li>Guarda todos os arquivos numa pasta</li><li>Alimenta o agente de Informações Gerenciais</li></ul>
+        <dl><dt>Antes</dt><dd>Entrar em cada empresa do sistema e exportar o mesmo relatório.</dd><dt>Trava</dt><dd>Se uma janela desconhecida aparece, não clica às cegas.</dd></dl>
+      </article>
+      <article id="fiscal-envio-simples-nacional" class="agente fiscal" data-estado="producao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#fiscal-envio-simples-nacional-i"/></svg><div><h4>Envio do Simples Nacional</h4><p><span class="estado producao">Em produção</span><span>Navegador</span></p></div></header>
+        <p class="resumo">Reúne os documentos do mês de cada empresa e envia por <span class="nq">e-mail</span> ao cliente.</p>
+        <ul><li>Encontra DAS, extrato, declaração e recibo</li><li>Envia uma mensagem separada para cada contato</li><li>Mostra o que falta e o que já foi enviado</li></ul>
+        <dl><dt>Antes</dt><dd>Procurar os PDFs de cada empresa e montar <span class="nq">e-mail</span> por <span class="nq">e-mail</span>.</dd><dt>Trava</dt><dd>Começa em modo de teste e confere cada anexo antes de enviar.</dd></dl>
+      </article>
+      <article id="fiscal-onvio-notificacoes" class="agente fiscal" data-estado="producao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#fiscal-onvio-notificacoes-i"/></svg><div><h4>Notificações ONVIO</h4><p><span class="estado producao">Em produção</span><span>Navegador</span><span>Com manual</span></p></div></header>
+        <p class="resumo">Acompanha as pastas fiscais dos clientes e avisa quando chega arquivo.</p>
+        <ul><li>Diz o cliente, a pasta e o arquivo que mudou</li><li>Separa o que está pendente do que já foi visto</li><li>Gera a planilha de conferência do mês</li></ul>
+        <dl><dt>Antes</dt><dd>Abrir pasta por pasta para saber se chegou arquivo novo.</dd><dt>Trava</dt><dd>Somente leitura. Um teste falha se alguém incluir um comando de escrita.</dd></dl>
+      </article>
+      <article id="fiscal-envio-informativos" class="agente fiscal" data-estado="homologacao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#fiscal-envio-informativos-i"/></svg><div><h4>Envio de Informativos</h4><p><span class="estado homologacao">Em homologação</span><span>Navegador</span></p></div></header>
+        <p class="resumo">Cria campanhas de comunicados por <span class="nq">e-mail</span> para a carteira de clientes.</p>
+        <ul><li>Escolhe o público por grupo ou por empresa</li><li>Agenda envio semanal, mensal ou anual</li><li>Registra devoluções e respostas</li></ul>
+        <dl><dt>Antes</dt><dd>Mandar comunicados para a carteira de clientes, um a um.</dd><dt>Trava</dt><dd>Enviar a todos pede confirmação. Se a fila parar, ela continua sem repetir ninguém.</dd></dl>
+      </article>
+      <article id="fiscal-envio-guias" class="agente fiscal" data-estado="homologacao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#fiscal-envio-guias-i"/></svg><div><h4>Envio de Guias de Parcelamento</h4><p><span class="estado homologacao">Em homologação</span><span>Navegador</span></p></div></header>
+        <p class="resumo">Lê as guias de parcelamento, identifica a empresa e envia ao cliente.</p>
+        <ul><li>Separa parcelamentos federais e estaduais</li><li>Explica no <span class="nq">e-mail</span> o que está em atraso</li><li>Agenda envios e gera relatório por empresa</li></ul>
+        <dl><dt>Antes</dt><dd>Separar as guias do mês, conferir e mandar ao cliente certo.</dd><dt>Trava</dt><dd>Guia de outra empresa ou repetida não sai; parcela anterior é identificada como em atraso.</dd></dl>
+      </article>
+      </div>
+    </section>
+    <section class="setor" data-setor="mercantil" aria-labelledby="t-mercantil">
+      <h3 id="t-mercantil">Setor Mercantil <small>5 projetos</small></h3>
+      <div class="cartoes" tabindex="0" role="group" aria-label="Agentes: Setor Mercantil">
+      <article id="mercantil-licencas" class="agente mercantil" data-estado="producao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#mercantil-licencas-i"/></svg><div><h4>Controle de Licenças</h4><p><span class="estado producao">Em produção</span><span>Navegador</span><span>Com manual</span></p></div></header>
+        <p class="resumo">Reúne alvará, bombeiros, ambiental e sanitária numa planilha online.</p>
+        <ul><li>Mostra o que venceu e o que vence em 15 dias</li><li>Controla dispensas e destaques por cor</li><li>Guarda o histórico e exporta Excel</li></ul>
+        <dl><dt>Antes</dt><dd>Manter licenças e validades em seis abas de um arquivo.</dd><dt>Trava</dt><dd>Empresa incluída numa aba aparece em todas as outras.</dd></dl>
+      </article>
+      <article id="mercantil-acompanhamento-processos" class="agente mercantil" data-estado="producao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#mercantil-acompanhamento-processos-i"/></svg><div><h4>Acompanhamento de Processos</h4><p><span class="estado producao">Em produção</span><span>Navegador</span></p></div></header>
+        <p class="resumo">Conduz a abertura e a alteração de empresas, da ficha do cliente à conclusão.</p>
+        <ul><li>Envia um link para o cliente preencher ou conferir</li><li>Segue um roteiro com valores e documentos</li><li>Gera relatórios por etapa e por responsável</li></ul>
+        <dl><dt>Antes</dt><dd>Acompanhar aberturas e alterações de empresa sem um lugar único.</dd><dt>Trava</dt><dd>Quem opera vê somente os processos que recebeu.</dd></dl>
+      </article>
+      <article id="mercantil-relacao-empresas-socios" class="agente mercantil" data-estado="producao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#mercantil-relacao-empresas-socios-i"/></svg><div><h4>Relação de Empresas e Sócios</h4><p><span class="estado producao">Em produção</span><span>Navegador</span></p></div></header>
+        <p class="resumo">Liga cada sócio às suas empresas, e cada empresa aos seus sócios.</p>
+        <ul><li>Pesquisa pelos dois lados do vínculo</li><li>Mostra os aniversariantes</li><li>Importa e exporta Excel</li></ul>
+        <dl><dt>Antes</dt><dd>O vínculo entre sócio e empresa era um texto livre na planilha.</dd><dt>Trava</dt><dd>Nome parecido não vira vínculo. Alguém precisa confirmar.</dd></dl>
+      </article>
+      <article id="mercantil-certidoes" class="agente mercantil" data-estado="homologacao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#mercantil-certidoes-i"/></svg><div><h4>Controle de Certidões</h4><p><span class="estado homologacao">Em homologação</span><span>Navegador</span></p></div></header>
+        <p class="resumo">Vigia a validade de seis certidões por empresa e avisa antes de vencer.</p>
+        <ul><li>Cobre FGTS, Receita, trabalhista, municipal e mais duas</li><li>Ordena do mais urgente ao menos</li><li>Avisa na tela do Windows</li></ul>
+        <dl><dt>Antes</dt><dd>Vigiar a validade de seis certidões por empresa numa planilha.</dd><dt>Trava</dt><dd>Cada certidão tem seu prazo de aviso, de 5 a 30 dias.</dd></dl>
+      </article>
+      <article id="mercantil-formulario" class="agente mercantil" data-estado="prototipo" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#mercantil-formulario-i"/></svg><div><h4>Formulário de Abertura de Empresa</h4><p><span class="estado prototipo">Protótipo</span><span>Navegador</span></p></div></header>
+        <p class="resumo">Colhe os dados de uma nova empresa em seis etapas, com revisão no final.</p>
+        <ul><li>Monta o quadro de sócios</li><li>Mostra só os campos que se aplicam ao caso</li><li>Salva o rascunho para continuar depois</li></ul>
+        <dl><dt>Antes</dt><dd>Colher os dados de uma nova empresa num documento de texto.</dd><dt>Trava</dt><dd>Só fecha quando a participação dos sócios soma 100%.</dd></dl>
+      </article>
+      </div>
+    </section>
+    <section class="setor" data-setor="geral" aria-labelledby="t-geral">
+      <h3 id="t-geral">Projetos gerais <small>2 projetos</small></h3>
+      <div class="cartoes" tabindex="0" role="group" aria-label="Agentes: Projetos gerais">
+      <article id="geral-certificados-digitais" class="agente geral" data-estado="homologacao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#geral-certificados-digitais-i"/></svg><div><h4>Controle de Certificados Digitais</h4><p><span class="estado homologacao">Em desenvolvimento</span><span>Navegador</span></p></div></header>
+        <p class="resumo">Acompanha o vencimento dos certificados digitais e avisa os clientes.</p>
+        <ul><li>Envia até três avisos por <span class="nq">e-mail</span></li><li>Recebe as respostas e agrupa por empresa</li><li>Prioriza os vencidos e os mais próximos</li></ul>
+        <dl><dt>Antes</dt><dd>Acompanhar vencimentos e avisar cliente por cliente.</dd><dt>Trava</dt><dd>A resposta do cliente só encerra o caso depois de uma pessoa confirmar.</dd></dl>
+      </article>
+      <article id="geral-reforma-tributaria" class="agente geral" data-estado="homologacao" data-onde="Navegador">
+        <header><svg class="ico" aria-hidden="true"><use href="#geral-reforma-tributaria-i"/></svg><div><h4>Reforma Tributária</h4><p><span class="estado homologacao">Em homologação</span><span>Navegador</span></p></div></header>
+        <p class="resumo">Simula CBS e IBS com os motores de cálculo oficiais da Receita.</p>
+        <ul><li>Compara o Simples puro com o híbrido</li><li>Confere <span class="nq">NF-e</span> e <span class="nq">NFC-e</span></li><li>Sugere a classificação a partir do CNAE</li></ul>
+        <dl><dt>Antes</dt><dd>Estudar CBS e IBS sem um lugar para simular os casos.</dd><dt>Trava</dt><dd>O portal não cria alíquota nem esconde aviso do motor oficial.</dd></dl>
+      </article>
+      </div>
+    </section>
+    <p class="vazio" id="vazio" hidden>Nenhum agente com essas palavras. Tente “guia”, “certidão” ou “frete”.</p>
+    <p class="nota-estado">Os estados mostram a apresentação das ferramentas na plataforma em dezembro de 2026. Um card disponível não substitui a validação fiscal, jurídica ou operacional da versão instalada.</p>
+
+    <aside class="interno" id="interno">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 22v-7a10 10 0 0 1 20 0v7" fill="none" stroke="currentColor" stroke-width="4"/><rect x="8" y="21" width="32" height="22" rx="5" fill="currentColor"/><path d="M24 29v6" stroke="#04110e" stroke-width="4" stroke-linecap="round"/></svg>
+      <div>
+        <h3>Por que o código não está no GitHub</h3>
+        <p>Os agentes são usados internamente pelo escritório de contabilidade, dentro da rotina e com as regras dele. Por isso o código fica em repositório privado. Aqui eu mostro o que cada um faz e como foi construído, com dados fictícios. A exceção é o Simulador do Simples Nacional, que qualquer pessoa pode abrir.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============================ PLATAFORMA ============================ -->
+<section class="faixa" id="plataforma">
+  <div class="miolo">
+    <div class="titulo">
+      <h2>Uma plataforma para abrir tudo</h2>
+      <p>Criei um ponto de acesso que organiza as ferramentas por setor, abre manuais e confere atualizações. Cada projeto mantém suas próprias regras e pode evoluir de forma independente.</p>
+    </div>
+    <div class="temas">
+      <fieldset>
+        <legend class="oculto">Tema da plataforma</legend>
+        <label><input type="radio" name="tema" value="claro">Modo claro</label>
+        <label><input type="radio" name="tema" value="dois" checked>Os dois</label>
+        <label><input type="radio" name="tema" value="escuro">Modo escuro</label>
+      </fieldset>
+      <div class="tela brilho-coral" tabindex="0" role="group" aria-label="Tela da plataforma">
+        <div class="par">
+          <img src="img/launcher-claro.webp" width="1320" height="800" loading="lazy" alt="Tela da plataforma no modo claro: menu lateral por setor, busca e cartões de agentes com botões para abrir e ler o manual.">
+          <img src="img/launcher-escuro.webp" width="1320" height="800" loading="lazy" alt="A mesma tela no modo escuro.">
+        </div>
+      </div>
+      <p class="nota">Tela real do programa, com marca neutra e só os agentes que desenvolvi.</p>
+    </div>
+    <ul class="recursos">
+      <li><strong>Busca que perdoa erro</strong>Acha o agente mesmo com a palavra digitada errada.</li>
+      <li><strong>Atualização conferida</strong>Confere a integridade do instalador antes de abrir.</li>
+      <li><strong>Acesso por setor</strong>Cada pessoa vê o que a permissão dela alcança.</li>
+      <li><strong>Manuais a um clique</strong>O botão fica no cartão do próprio agente.</li>
+      <li><strong>Modo claro e escuro</strong>Acompanha o Windows e troca com a janela aberta.</li>
+      <li><strong>Espaço para outros autores</strong>Ferramentas de terceiros entram com selo de externa.</li>
+    </ul>
+
+    <div class="lado">
+      <div>
+        <h3>Um painel mostra o que está sendo usado</h3>
+        <p>Um painel administrativo reúne as aberturas, os horários, as versões instaladas e as falhas. Com ele, dá para saber qual ferramenta ajuda mais e onde alguém travou.</p>
+        <p>Ele registra só o uso. Conteúdo fiscal, arquivos e senhas ficam fora da coleta.</p>
+        <p class="nota">Os números desta tela são fictícios.</p>
+      </div>
+      <div class="tela brilho-azul"><img src="img/painel-ilustracao.svg" width="1200" height="720" loading="lazy" alt="Ilustração com dados fictícios de um painel de uso das ferramentas, indicadores e gráfico por dia."></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ MANUAIS ============================ -->
+<section class="faixa" id="manuais">
+  <div class="miolo">
+    <div class="titulo">
+      <h2>Sete manuais para ninguém depender de mim</h2>
+      <p>Escrevi para quem usa, não para quem programa. Cada manual abre no navegador, tem busca e pode ser salvo em PDF.</p>
+    </div>
+    <ul class="estante" tabindex="0" aria-label="Capas dos manuais">
+      <li style="--n:0"><img src="img/manual-0.webp" width="560" height="283" loading="lazy" alt="Capa do manual de Relatório de Retenções"><strong>Relatório de Retenções</strong><span>9 capítulos</span></li>
+      <li style="--n:1"><img src="img/manual-1.webp" width="560" height="303" loading="lazy" alt="Capa do manual de Cálculo de Frete"><strong>Cálculo de Frete</strong><span>7 capítulos</span></li>
+      <li style="--n:2"><img src="img/manual-2.webp" width="560" height="265" loading="lazy" alt="Capa do manual de Alteração de Grupos"><strong>Alteração de Grupos</strong><span>7 capítulos</span></li>
+      <li style="--n:3"><img src="img/manual-3.webp" width="560" height="303" loading="lazy" alt="Capa do manual de Informações Gerenciais"><strong>Informações Gerenciais</strong><span>7 capítulos</span></li>
+      <li style="--n:4"><img src="img/manual-4.webp" width="560" height="300" loading="lazy" alt="Capa do manual de Controle de Licenças"><strong>Controle de Licenças</strong><span>10 capítulos</span></li>
+      <li style="--n:5"><img src="img/manual-5.webp" width="560" height="303" loading="lazy" alt="Capa do manual de Notas Inutilizadas"><strong>Notas Inutilizadas</strong><span>7 capítulos</span></li>
+      <li style="--n:6"><img src="img/manual-6.webp" width="560" height="283" loading="lazy" alt="Capa do manual de Notificações ONVIO"><strong>Notificações ONVIO</strong><span>8 capítulos</span></li>
+      <li class="soma"><b>55</b><strong>capítulos</strong><span>quase 12 mil palavras</span></li>
+    </ul>
+    <ol class="dentro">
+      <li><strong>Para que serve</strong>O que o agente faz e o que ele não faz.</li>
+      <li><strong>Passo a passo</strong>Onde clicar, na ordem, do começo ao fim.</li>
+      <li><strong>O que revisar</strong>Os pontos que precisam do olho de uma pessoa.</li>
+      <li><strong>Problemas comuns</strong>O que fazer quando algo não sai como esperado.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ DEMONSTRAÇÕES ============================ -->
+<section class="faixa" id="casos">
+  <div class="miolo">
+    <div class="titulo">
+      <h2>Três exemplos por dentro</h2>
+      <p>Em contabilidade, um número errado parece certo. Por isso, cada cálculo mostra de onde veio e para quando não fecha.</p>
+    </div>
+
+    <div class="lado prova-lado">
+      <div>
+        <h3>A soma denuncia o erro de leitura</h3>
+        <p>Ao ler um print, um 6 pode virar 5 sem ninguém notar. O agente de Informações Gerenciais compara a soma das linhas com o total impresso. Se não fecha, a leitura não entra.</p>
+        <p>Neste exemplo, um valor foi lido errado.</p>
+        <button class="botao" type="button" id="reler">Reler o valor</button>
+      </div>
+      <table class="prova" id="prova">
+        <caption>Leitura do print</caption>
+        <thead><tr><th scope="col">Descrição</th><th scope="col">Valor lido</th></tr></thead>
+        <tbody>
+          <tr><td>Compra de mercadoria</td><td>52.310,40</td></tr>
+          <tr class="suspeita"><td>Compra de combustível</td><td id="valor-lido">7.855,20</td></tr>
+          <tr><td>Uso e consumo</td><td>2.390,60</td></tr>
+          <tr><td>Bonificação</td><td>6.105,80</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th scope="row">Soma das linhas</th><td id="soma">68.662,00</td></tr>
+          <tr><th scope="row">Total impresso</th><td>68.672,00</td></tr>
+          <tr class="veredito"><th scope="row">Diferença</th><td id="diferenca">10,00</td></tr>
+        </tfoot>
+      </table>
+      <p class="oculto" id="aviso-prova" aria-live="polite"></p>
+    </div>
+
+    <div class="dupla">
+      <div>
+        <div class="tela brilho-azul"><img src="img/simulador.webp" width="1100" height="657" loading="lazy" alt="Simulador do Simples Nacional com dados de exemplo, total estimado do DAS e valor por tributo."></div>
+        <h3>Simulador do Simples, aberto para testar</h3>
+        <p>Estima o DAS de 2026 e mostra a conta por tributo. É uma simulação de apoio e não substitui o <span class="nq">PGDAS-D</span>.</p>
+        <a class="botao" href="https://jhonyrock21.github.io/simulador-simples-nacional/" target="_blank" rel="noopener">Abrir o simulador</a>
+      </div>
+      <div>
+        <div class="tela brilho-verde"><img src="img/reforma.webp" width="1028" height="533" loading="lazy" alt="Comparação de IBS e CBS entre o Simples puro e o Simples híbrido, com valores de exemplo."></div>
+        <h3>Reforma tributária com cálculo oficial</h3>
+        <p>O portal monta a operação e envia aos motores publicados pela Receita Federal. As ressalvas do motor aparecem junto do resultado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ MÉTODO ============================ -->
+<section class="faixa" id="metodo">
+  <div class="miolo">
+    <div class="titulo">
+      <h2>De uma ferramenta em abril a 19 projetos em dezembro</h2>
+      <p>Cada barra vai do primeiro ao último registro no histórico do projeto em 2026. Os primeiros continuaram evoluindo enquanto os novos nasciam.</p>
+    </div>
+    <div class="linha-tempo" role="list">
+      <div class="meses" aria-hidden="true"><span>Abr</span><span>Mai</span><span>Jun</span><span>Jul</span><span>Ago</span><span>Set</span><span>Out</span><span>Nov</span><span>Dez</span></div>
+      <div role="listitem" style="--i:116;--f:252"><span>Retenções</span><b><i></i></b></div>
+      <div role="listitem" style="--i:127;--f:330"><span>Grupos</span><b><i></i></b></div>
+      <div role="listitem" class="nucleo" style="--i:160;--f:341"><span>Plataforma</span><b><i></i></b></div>
+      <div role="listitem" style="--i:163;--f:330"><span>Notas Inutilizadas</span><b><i></i></b></div>
+      <div role="listitem" style="--i:183;--f:327"><span>Frete</span><b><i></i></b></div>
+      <div role="listitem" style="--i:189;--f:302"><span>Regime Especial</span><b><i></i></b></div>
+      <div role="listitem" style="--i:203;--f:253"><span>Simulador Simples</span><b><i></i></b></div>
+      <div role="listitem" style="--i:208;--f:330"><span>Inf. Gerenciais</span><b><i></i></b></div>
+      <div role="listitem" style="--i:209;--f:307"><span>Certificados</span><b><i></i></b></div>
+      <div role="listitem" style="--i:218;--f:330"><span>Envio do Simples</span><b><i></i></b></div>
+      <div role="listitem" style="--i:231;--f:288"><span>ONVIO</span><b><i></i></b></div>
+      <div role="listitem" style="--i:232;--f:303"><span>Licenças</span><b><i></i></b></div>
+      <div role="listitem" style="--i:266;--f:323"><span>Informativos</span><b><i></i></b></div>
+      <div role="listitem" style="--i:287;--f:294"><span>Form. de Abertura</span><b><i></i></b></div>
+      <div role="listitem" style="--i:289;--f:330"><span>Processos</span><b><i></i></b></div>
+      <div role="listitem" style="--i:296;--f:300"><span>Baixar Resumos</span><b><i></i></b></div>
+      <div role="listitem" style="--i:309;--f:341"><span>Sócios</span><b><i></i></b></div>
+      <div role="listitem" style="--i:310;--f:341"><span>Certidões</span><b><i></i></b></div>
+      <div role="listitem" style="--i:322;--f:341"><span>Guias</span><b><i></i></b></div>
+      <div role="listitem" style="--i:322;--f:329"><span>Reforma Tributária</span><b><i></i></b></div>
+    </div>
+
+    <h3 class="sub">O caminho de cada agente</h3>
+    <ol class="passos">
+      <li><strong>Entender a rotina</strong>Vejo a tarefa com quem faz e anoto entradas, saídas e o que não pode dar errado.</li>
+      <li><strong>Escrever as regras</strong>Antes do código, o projeto ganha um arquivo com limites, travas e decisões.</li>
+      <li><strong>Construir por partes</strong>Primeiro a etapa em que errar custa mais. A tela bonita vem depois.</li>
+      <li><strong>Provar com testes</strong>Regra que quebrou uma vez vira teste. Ensaio também o instalador pronto.</li>
+      <li><strong>Homologar com o setor</strong>Entra com selo de teste e aviso. Só vai para produção por decisão de quem usa.</li>
+      <li><strong>Manter</strong>Versão numerada, histórico, manual e a versão anterior guardada para voltar.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ IA ============================ -->
+<section class="faixa" id="ia">
+  <div class="miolo">
+    <div class="titulo">
+      <h2>Eu dirijo o projeto. Claude e ChatGPT são minhas ferramentas.</h2>
+      <p>Uma ferramenta boa depende de quem a conduz. Eu dou a direção e as regras, coloco uma IA para conferir a outra e só aceito o que foi provado.</p>
+    </div>
+    <div class="ia-grade">
+      <div class="debate">
+        <h3>O dia em que pus as duas para debater</h3>
+        <p>Antes de começar o agente de Informações Gerenciais, criei um documento com turnos, limite de rodadas e uma ordem: separar fato de hipótese e não tocar em código. Trechos da conversa:</p>
+        <blockquote class="gpt"><cite>ChatGPT (Codex)</cite>“O desenvolvimento pode começar agora pela normalização da planilha.”</blockquote>
+        <blockquote class="claude"><cite>Claude</cite>“Mas a ordem precisa mudar, e por um motivo que só apareceu ao abrir os arquivos.”</blockquote>
+        <p class="rubrica">O relatório exportado pelo sistema tinha um defeito interno. O Excel tolerava, mas o programa não conseguiria abrir.</p>
+        <blockquote class="gpt"><cite>ChatGPT (Codex)</cite>“A resposta alterou materialmente o plano.”</blockquote>
+        <p class="fecho">Com isso, mudei a ordem e comecei pela leitura segura do arquivo. O cálculo ficou bloqueado até a aprovação de uma pessoa.</p>
+      </div>
+      <div class="divisao">
+        <table>
+          <caption>Quem conduz e quem executa</caption>
+          <thead><tr><th scope="col">O que eu faço</th><th scope="col">O que a IA executa</th></tr></thead>
+          <tbody>
+            <tr><td>Levanto a rotina com o setor e defino o problema</td><td>Organiza o material que eu entrego</td></tr>
+            <tr><td>Defino as regras, os limites e as travas</td><td>Gera o código dentro dessas regras</td></tr>
+            <tr><td>Comparo os caminhos e escolho um</td><td>Lista opções e aponta riscos</td></tr>
+            <tr><td>Testo na tela, acho a falha e mando refazer</td><td>Corrige e roda os testes que eu peço</td></tr>
+            <tr><td>Aprovo, libero e respondo pelo resultado</td><td>Registra o que mudou em cada versão</td></tr>
+          </tbody>
+        </table>
+        <dl>
+          <dt>As regras vêm antes do pedido</dt>
+          <dd>Documento as decisões, limites e verificações para que as ferramentas de IA trabalhem dentro do contexto de cada projeto.</dd>
+          <dt>Print fiscal é lido no computador</dt>
+          <dd>Cheguei a ligar um agente a uma IA na nuvem e retirei. A leitura dos prints ficou local.</dd>
+          <dt>Resposta convincente não basta</dt>
+          <dd>Exijo testes automatizados e verifico o resultado na tela, inclusive no pacote que será entregue.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PERFIL ============================ -->
+<section class="faixa" id="perfil">
+  <div class="miolo">
+    <div class="titulo">
+      <h2>Engenharia, contabilidade e decisão humana</h2>
+      <p>Curso o 7º período de Engenharia de Computação com Inteligência Artificial na <span class="nq">UNI-CET</span>. No estágio iniciado em abril de 2026, aprendi a rotina contábil enquanto construía ferramentas com quem as utiliza.</p>
+    </div>
+    <ol class="trajetoria" aria-label="Experiência">
+      <li>
+        <p class="quando">abr/2026 até hoje</p>
+        <div>
+          <h3>Programação em escritório de contabilidade</h3>
+          <p class="onde">Estágio extracurricular</p>
+          <p>Da análise de uma tarefa repetitiva à entrega do sistema: desenho o fluxo, documento as regras, uso IA para acelerar a implementação, testo os casos críticos e acompanho a validação com o setor.</p>
+        </div>
+      </li>
+      <li>
+        <p class="quando">60 horas</p>
+        <div>
+          <h3>Desenvolvimento de sistemas na Inforgeneses</h3>
+          <p class="onde">Estágio curricular, cerca de três meses</p>
+          <p>Frontend, backend e documentação de dois projetos para a educação: <a href="#academicos"><span class="nq">e-MAPI</span> e EduRisk</a>.</p>
+        </div>
+      </li>
+      <li>
+        <p class="quando">60 horas</p>
+        <div>
+          <h3>Suporte técnico no Centro Hospitalar &amp; Maternidade Santa Fé</h3>
+          <p class="onde">Estágio curricular</p>
+          <p>Manutenção de computadores e impressoras, cabeamento de rede e organização de servidores e ramais, em um ambiente de saúde que lida com emergências.</p>
+        </div>
+      </li>
+    </ol>
+    <div class="fortes">
+      <div><h3>Entendo a operação</h3><p>Trabalhei com retenções, ICMS, <span class="nq">CT-e</span>, Simples Nacional, parcelamentos, certidões e abertura de empresas. A regra é revisada com quem responde por ela.</p></div>
+      <div><h3>Estruturo o trabalho com IA</h3><p>Conduzo ChatGPT e Claude com contexto, regras e critérios de aceite; comparo alternativas e verifico o código e o resultado antes de usar.</p></div>
+      <div><h3>Protejo ações sensíveis</h3><p>Automação de tela, envio de <span class="nq">e-mail</span> e documentos fiscais pedem prévia, confirmação, prevenção de repetição e rastreabilidade.</p></div>
+      <div><h3>Entrego e mantenho</h3><p>Produzo testes, manual, instalador e histórico de versões. Se uma falha aparecer, a correção entra no fluxo e vira verificação.</p></div>
+    </div>
+    <dl class="ferramentas">
+      <div><dt>Desenvolvimento</dt><dd>Python, JavaScript, TypeScript, Kotlin, PHP, SQL, HTML/CSS e PowerShell</dd></div>
+      <div><dt>Web e dados</dt><dd>Next.js, React, Node.js, FastAPI, Flask, PostgreSQL, SQLite, WebSocket, Excel, XML e PDF</dd></div>
+      <div><dt>Automação</dt><dd>Tkinter, Win32, OCR local, PyInstaller e Inno Setup</dd></div>
+      <div><dt>Qualidade</dt><dd>Testes automatizados, Playwright, Git, documentação e revisão humana</dd></div>
+      <div><dt>Design e dados</dt><dd>UX/UI com Figma, Power BI, pacote Office avançado e marketing digital</dd></div>
+      <div><dt>Infraestrutura</dt><dd>Manutenção de computadores e impressoras, cabeamento de rede, servidores e ramais</dd></div>
+      <div><dt>Idiomas</dt><dd>Português e inglês avançado</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============================ PROJETOS ACADÊMICOS ============================ -->
+<section class="faixa" id="academicos">
+  <div class="miolo">
+    <div class="titulo">
+      <h2>O que construí na graduação</h2>
+      <p>Curso Engenharia de Computação com Inteligência Artificial no Centro Universitário Tecnológico de Teresina (<span class="nq">UNI-CET</span>). Estes projetos vieram do curso e do estágio curricular.</p>
+    </div>
+    <div class="academicos-grid">
+      <article>
+        <p class="sobretitulo">TRANSPORTE ESCOLAR</p>
+        <h3>e-MAPI</h3>
+        <p>Organiza motoristas, veículos e alunos, cria rotas escolares e estima distância, duração e combustível.</p>
+        <p class="academicos-stack">Next.js · TypeScript · FastAPI · PostgreSQL</p>
+      </article>
+      <article>
+        <p class="sobretitulo">ANÁLISE DE DADOS EDUCACIONAIS</p>
+        <h3>EduRisk</h3>
+        <p>Analisa dados escolares para apontar alunos com risco de evasão, com backend próprio e modelo preditivo.</p>
+        <p class="academicos-stack">Python · Flask · PostgreSQL · XGBoost</p>
+      </article>
+      <article>
+        <p class="sobretitulo">GESTÃO DE PET SHOPS</p>
+        <h3>PetHood</h3>
+        <p>Aplicativo para celular que organiza os serviços de um pet shop, desenvolvido durante o curso.</p>
+        <p class="academicos-stack">Aplicativo mobile</p>
+      </article>
+    </div>
+    <ul class="recursos">
+      <li><strong>Palestra de cibersegurança</strong>Cuidados nas redes sociais e proteção de senhas.</li>
+      <li><strong>Oficina de multímetro</strong>Uso de ferramentas de aferição elétrica.</li>
+      <li><strong>Ações na comunidade</strong>Trabalhos públicos e comunitários pela faculdade.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================ CONTATO ============================ -->
+<section class="final" id="contato">
+  <div class="miolo">
+    <h2>Vamos transformar uma rotina em um sistema útil?</h2>
+    <p>Conte qual tarefa toma o tempo da sua equipe. Cada solução começa com a tarefa real, as regras do setor e um jeito claro de conferir o resultado.</p>
+    <p class="acoes">
+      <a class="botao" href="mailto:jhonydavi21@outlook.com">jhonydavi21@outlook.com</a>
+      <a class="botao vazado" href="https://github.com/jhonyrock21" target="_blank" rel="noopener">Meu GitHub</a>
+      <a class="botao vazado" href="https://jhonyrock21.github.io/simulador-simples-nacional/" target="_blank" rel="noopener">Testar o simulador</a>
+    </p>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="miolo">
+    <p><strong>Jhonatas David</strong><br>Engenharia de Computação, IA e sistemas para contabilidade</p>
+    <p>Telas com dados fictícios. O código dos agentes de uso interno não é público. Domínio, Onvio, Claude e ChatGPT são marcas de seus titulares.</p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

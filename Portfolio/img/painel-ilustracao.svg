@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Painel de uso</title>
+  <desc id="desc">Representação fictícia de indicadores operacionais e gráfico de uso.</desc>
+  <rect width="1200" height="720" rx="22" fill="#f4f8fa"/>
+  <rect width="188" height="720" rx="22" fill="#0b2535"/>
+  <path d="M188 0v720" stroke="#cbdce4"/>
+  <circle cx="35" cy="42" r="10" fill="#ff825d"/>
+  <text x="55" y="49" fill="#f6f9fa" font-size="21" font-family="Arial,sans-serif" font-weight="700">Painel</text>
+  <rect x="15" y="101" width="158" height="43" rx="9" fill="#285571"/>
+  <g font-family="Arial,sans-serif" font-size="16" fill="#c8d9e1">
+    <text x="35" y="129" fill="#ffffff" font-weight="700">▦  Visão geral</text>
+    <text x="35" y="190">▤  Ferramentas</text>
+    <text x="35" y="237">◷  Horários</text>
+    <text x="35" y="284">▣  Estações</text>
+    <text x="35" y="331">△  Ocorrências</text>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <text x="224" y="48" fill="#f36f49" font-size="13" font-weight="700" letter-spacing="2">GESTÃO OPERACIONAL</text>
+    <text x="224" y="84" fill="#12354a" font-size="29" font-weight="700">Uso das ferramentas</text>
+    <text x="224" y="111" fill="#5d7582" font-size="15">Indicadores ilustrativos, sem dados de pessoas ou clientes.</text>
+    <rect x="222" y="144" width="137" height="39" rx="9" fill="#163f59"/>
+    <text x="247" y="169" fill="#ffffff" font-size="14" font-weight="700">Últimos 30 dias</text>
+    <rect x="372" y="144" width="219" height="39" rx="9" fill="#ffffff" stroke="#d2e0e6"/>
+    <text x="390" y="169" fill="#31586a" font-size="14">Todos os setores  ▾</text>
+    <g>
+      <rect x="222" y="207" width="290" height="157" rx="14" fill="#ffffff" stroke="#dde8ec"/>
+      <text x="242" y="242" fill="#57717e" font-size="16">Aberturas de ferramentas</text>
+      <text x="242" y="302" fill="#12354a" font-size="49" font-weight="700">128</text>
+      <text x="242" y="339" fill="#29805c" font-size="13">Exemplo fictício</text>
+      <rect x="534" y="207" width="290" height="157" rx="14" fill="#ffffff" stroke="#dde8ec"/>
+      <text x="554" y="242" fill="#57717e" font-size="16">Ferramentas utilizadas</text>
+      <text x="554" y="302" fill="#12354a" font-size="49" font-weight="700">12</text>
+      <text x="554" y="339" fill="#29805c" font-size="13">Exemplo fictício</text>
+      <rect x="846" y="207" width="308" height="157" rx="14" fill="#ffffff" stroke="#dde8ec"/>
+      <text x="866" y="242" fill="#57717e" font-size="16">Estações ativas</text>
+      <text x="866" y="302" fill="#12354a" font-size="49" font-weight="700">08</text>
+      <text x="866" y="339" fill="#29805c" font-size="13">Exemplo fictício</text>
+    </g>
+    <rect x="222" y="392" width="932" height="288" rx="14" fill="#ffffff" stroke="#dde8ec"/>
+    <text x="245" y="430" fill="#12354a" font-size="21" font-weight="700">Atividade ao longo do tempo</text>
+    <text x="245" y="454" fill="#718a96" font-size="14">Quantidade de aberturas por dia · valores de exemplo</text>
+    <g stroke="#e5eef1" stroke-width="1">
+      <path d="M259 495h860M259 540h860M259 585h860M259 630h860"/>
+    </g>
+    <path d="M261 610 305 588 350 600 395 559 440 568 485 532 530 551 575 510 620 526 665 493 710 512 755 474 800 492 845 464 890 480 935 447 980 467 1025 438 1070 458 1116 428v205H261Z" fill="#dceef6"/>
+    <path d="M261 610 305 588 350 600 395 559 440 568 485 532 530 551 575 510 620 526 665 493 710 512 755 474 800 492 845 464 890 480 935 447 980 467 1025 438 1070 458 1116 428" fill="none" stroke="#2778a4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#2778a4"><circle cx="575" cy="510" r="5"/><circle cx="755" cy="474" r="5"/><circle cx="935" cy="447" r="5"/><circle cx="1116" cy="428" r="5"/></g>
+  </g>
+</svg>
